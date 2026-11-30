@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Calderón | Automation, AI Agents, Odoo &amp; Python</title>
+  <meta name="description" content="Portafolio profesional de Carlos Calderón: Automatización con n8n, Agentes de IA (RAG, MCP, WhatsApp), Odoo ERP y Python." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">carlos<span>.dev</span></a>
+      <div class="nav-links">
+        <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+        <a href="#habilidades" data-i18n="nav_skills">Stack</a>
+        <a href="#experiencia" data-i18n="nav_experience">Experiencia</a>
+        <a href="#certificaciones" data-i18n="nav_certs">Certificaciones</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <div class="badge">
+        <span class="dot"></span>
+        <span data-i18n="hero_badge">Disponible para trabajo remoto · GMT-4</span>
+      </div>
+      <h1>Carlos Calderón</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">
+        Especialista en Automatización (n8n &amp; Agentes IA) · Implementador Odoo ERP · Python
+      </p>
+      <p class="hero-desc" data-i18n="hero_desc">
+        Ingeniero con experiencia en monitoreo de sistemas críticos y gestión de inventarios. Construyo flujos automatizados en n8n, agentes conversacionales con IA (WhatsApp, RAG, MCP), integraciones API y soluciones ERP en Odoo.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary" data-i18n="hero_cta_projects">Ver Proyectos</a>
+        <a href="assets/CV_Carlos_Calderon_Tech_ES.pdf" target="_blank" class="btn btn-secondary" data-i18n="hero_cta_cv_es">Descargar CV (ES)</a>
+        <a href="assets/CV_Carlos_Calderon_Tech_EN.pdf" target="_blank" class="btn btn-secondary" data-i18n="hero_cta_cv_en">Download CV (EN)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="proyectos" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projects_title">Proyectos Destacados</h2>
+        <p class="section-sub" data-i18n="projects_sub">Arquitecturas reales de automatización, IA aplicada y ERP.</p>
+
+        <div class="grid projects-grid">
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="tag">n8n · WhatsApp · Redis · OpenAI</span>
+            </div>
+            <h3 data-i18n="p1_title">Agente IA Multimodal para WhatsApp</h3>
+            <p data-i18n="p1_desc">
+              Bot conversacional para Meta Cloud API y Evolution API capaz de procesar texto, audio e imágenes. Usa Redis para agrupar mensajes consecutivos (debouncing) y memoria de contexto.
+            </p>
+            <div class="tech-list">
+              <span>n8n</span><span>Redis</span><span>WhatsApp API</span><span>OpenAI Vision/Audio</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="tag">n8n · MCP · Google Workspace</span>
+            </div>
+            <h3 data-i18n="p2_title">Asistente de Oficina con MCP</h3>
+            <p data-i18n="p2_desc">
+              Arquitectura cliente-servidor basada en Model Context Protocol (MCP) conectando Gmail, Google Calendar, Google Sheets y scraping de noticias como herramientas autónomas para IA.
+            </p>
+            <div class="tech-list">
+              <span>MCP Server/Client</span><span>Gmail</span><span>Calendar</span><span>Web Scraping</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="tag">n8n · RAG · Supabase · Cohere</span>
+            </div>
+            <h3 data-i18n="p3_title">Sistema RAG Avanzado Documental</h3>
+            <p data-i18n="p3_desc">
+              Pipeline de ingesta y consulta sobre documentos PDF extensos usando embeddings de OpenAI, base vectorial en Supabase, Cohere Reranker y memoria persistente en PostgreSQL.
+            </p>
+            <div class="tech-list">
+              <span>Supabase Vector</span><span>Cohere Reranker</span><span>PostgreSQL</span><span>RAG</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="tag">n8n · OCR · Structured Output</span>
+            </div>
+            <h3 data-i18n="p4_title">Automatización de Facturas PDF y CVs</h3>
+            <p data-i18n="p4_desc">
+              Extracción automática de datos estructurados desde facturas PDF hacia Google Sheets y pipeline de filtrado inteligente de currículums mediante parsers LLM.
+            </p>
+            <div class="tech-list">
+              <span>PDF Extraction</span><span>LLM Parser</span><span>Google Sheets</span><span>Forms</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="tag">n8n · Telegram · CoinGecko API</span>
+            </div>
+            <h3 data-i18n="p5_title">Agentes de Mercado y Telegram Bot</h3>
+            <p data-i18n="p5_desc">
+              Agente analista conectado a APIs financieras en tiempo real e historial de datos, junto a un bot de Telegram con memoria PostgreSQL y herramientas externas.
+            </p>
+            <div class="tech-list">
+              <span>Telegram API</span><span>REST APIs</span><span>Sub-workflows</span><span>JS Code</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-top">
+              <span class="tag">Odoo 18–20 · Python · ERP</span>
+            </div>
+            <h3 data-i18n="p6_title">Implementación Odoo ERP &amp; POS Python</h3>
+            <p data-i18n="p6_desc">
+              Configuración funcional de módulos Odoo (Inventario, Compras, Ventas) respaldada por experiencia real en almacenes, más sistema de facturación GUI en Python/Tkinter.
+            </p>
+            <div class="tech-list">
+              <span>Odoo 20/19/18</span><span>Inventario</span><span>Python</span><span>Tkinter</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="skills_title">Stack Tecnológico</h2>
+        <div class="grid skills-grid">
+          <div class="card">
+            <h3 data-i18n="s1_title">Automatización e IA</h3>
+            <ul>
+              <li>n8n (Workflows, Webhooks, MCP, Agentes IA)</li>
+              <li>RAG (Supabase Vector, Cohere, OpenAI)</li>
+              <li>WhatsApp Cloud/Evolution &amp; Telegram APIs</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 data-i18n="s2_title">ERP y Negocio</h3>
+            <ul>
+              <li>Odoo 20 | 19 | 18 (Implementación funcional)</li>
+              <li>Inventario, Compras, Ventas y Contabilidad</li>
+              <li>Gestión de Proyectos (PMI / MS Project)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 data-i18n="s3_title">Desarrollo y Sistemas</h3>
+            <ul>
+              <li>Python (Scripting, Automatización, Tkinter)</li>
+              <li>PostgreSQL, SQLite, Redis, JSON, REST APIs</li>
+              <li>Linux, Bash, Git &amp; GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="exp_title">Experiencia Previa (Sistemas y Operaciones)</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2019 – 2026</div>
+            <div class="timeline-body">
+              <h3 data-i18n="e1_title">Especialista de Operaciones y Control en Tiempo Real</h3>
+              <p class="company">Econat LTDA. (2024–2026) · YPFB Transporte S.A. (2019–2021)</p>
+              <p data-i18n="e1_desc">Monitoreo continuo mediante sistemas HMI/SCADA de telemetría en tiempo real, análisis de métricas, gestión de alarmas e incidentes críticos bajo SLAs estrictos.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2018 – 2019</div>
+            <div class="timeline-body">
+              <h3 data-i18n="e2_title">Encargado de Almacén, Compras e Inventarios</h3>
+              <p class="company">T&amp;C – Operación Margarita</p>
+              <p data-i18n="e2_desc">Control de stock mínimo, catalogación, despacho y reposición de insumos críticos (base práctica directa para implementación de Odoo Inventario y Compras).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificaciones" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="certs_title">Educación y Certificaciones</h2>
+        <div class="grid certs-grid">
+          <div class="card cert-card">
+            <h3>N8N desde cero: Automatizaciones y Agentes IA</h3>
+            <p class="cert-meta">Udemy · 19 horas · Nov 2026</p>
+            <a href="https://ude.my/UC-7f1c2e74-9119-428b-b258-87cf005c8b84" target="_blank" rel="noopener" data-i18n="verify_cert">Verificar certificado →</a>
+          </div>
+          <div class="card cert-card">
+            <h3>Odoo 20 | 19 | 18 para Implementadores</h3>
+            <p class="cert-meta">Udemy · 25 horas · Nov 2026</p>
+            <a href="https://ude.my/UC-762b69c1-7b1f-47b4-a892-0ad017048ca9" target="_blank" rel="noopener" data-i18n="verify_cert">Verificar certificado →</a>
+          </div>
+          <div class="card cert-card">
+            <h3>Python TOTAL: Programador Avanzado</h3>
+            <p class="cert-meta">Udemy · 30.5 horas · Jun 2023</p>
+            <a href="https://ude.my/UC-dc638731-2a6e-48f6-8ace-32923cc76af5" target="_blank" rel="noopener" data-i18n="verify_cert">Verificar certificado →</a>
+          </div>
+          <div class="card cert-card">
+            <h3>Project Management: Gestión de Proyectos</h3>
+            <p class="cert-meta">Udemy · 36 horas · Sep 2021</p>
+            <a href="https://ude.my/UC-896e52ff-885e-4896-bba3-08e969e66c76" target="_blank" rel="noopener" data-i18n="verify_cert">Verificar certificado →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container contact-box">
+        <h2 class="section-title" data-i18n="contact_title">¿Trabajamos juntos?</h2>
+        <p data-i18n="contact_desc">Disponible para posiciones remotas a tiempo completo, medio tiempo o proyectos freelance de automatización con n8n, Agentes IA, Python y Odoo.</p>
+        <div class="contact-links">
+          <a href="mailto:carlos.calderon19@outlook.com" class="btn btn-primary">carlos.calderon19@outlook.com</a>
+          <a href="https://www.linkedin.com/in/carloscalderonengineer/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/carloscald-dev/n8n-ai-automation-portfolio" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Repos</a>
+          <a href="https://wa.me/59175310363" target="_blank" rel="noopener" class="btn btn-secondary">WhatsApp (+591 75310363)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Carlos Alberto Calderón Cuéllar · Santa Cruz, Bolivia (GMT-4)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
